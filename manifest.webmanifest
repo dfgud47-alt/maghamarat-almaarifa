@@ -1,18 +1,26 @@
 {
   "name": "مغامرات المعرفة",
   "short_name": "مغامرات المعرفة",
+  "description": "موسوعة تفاعلية للاستكشاف والتعلم والمرح",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#faf7ef",
-  "theme_color": "#234b3b",
+  "background_color": "#fbf8f2",
+  "theme_color": "#6b2c63",
   "lang": "ar",
   "dir": "rtl",
   "icons": [
     {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
